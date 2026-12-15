@@ -49,6 +49,9 @@
     "url-join": "^4.0.1",
     "uuid": "^3.3.3"
   },
+  "overrides": {
+    "cross-spawn": "^6.0.8"
+  },
   "devDependencies": {
     "cli-glob": "^0.1.0",
     "eslint": "^5.16.0",
